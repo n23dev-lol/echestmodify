@@ -1,0 +1,17 @@
+name: EchestKit
+version: '1.0'
+main: dev.echestkit.EchestKitPlugin
+api-version: '1.21'
+description: Resets a player's ender chest to a configured kit when they die.
+commands:
+  echestkit:
+    description: Manage the ender chest kit.
+    usage: /<command> <edit|clear|reload>
+    permission: echestkit.admin
+permissions:
+  echestkit.admin:
+    description: Use /echestkit.
+    default: op
+  echestkit.exempt:
+    description: Ender chest is NOT reset on death.
+    default: false

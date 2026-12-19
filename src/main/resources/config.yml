@@ -1,0 +1,8 @@
+# EchestKit - on death, the ender chest is wiped and replaced with the saved kit.
+# Set the kit in-game with /echestkit edit (put items/shulkers in, close the window).
+
+# Sent to the player when their ender chest is restocked. Empty = no message.
+message: "&aYour ender chest was restocked."
+
+# Worlds where deaths do NOT reset the ender chest.
+disabled-worlds: []
